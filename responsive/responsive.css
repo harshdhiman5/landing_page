@@ -1,0 +1,396 @@
+@media screen and (max-width: 768px) {
+    .logo{
+        width: 100%;
+        text-align: center;
+    }
+    .inner-top{
+        display: block;
+    }
+    .button-links>a{
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .btn-freedemo{
+        margin-right: 0;
+    }
+    .inner-nav{
+        display: none;
+    }
+    .boxes{
+        display: block;
+    }
+    .div-leftbox, .right-box{
+        width: 100%;
+    }
+    .left-box{
+        margin-right: 0px;
+    }
+    .boxes-howwework{
+        display: block;
+    }
+    .work-img{
+        width: 100%;
+    }
+    .arrow1, .arrow2{
+        display: none;
+    }
+    .work-txt1{
+        position: static;
+        width: 100%;
+        margin: 40px 0px;
+    }
+    .work-img2{
+        width: 100%;
+    }
+    .work-txt2{
+        width: 100%;
+        display: block;
+        position: static;
+        margin: 40px 0px;
+    }
+    .boxes-syllabus{
+        display: block;
+    }
+    .curriculum{
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .keyfeatures{
+        width: 100%;
+        position: relative;
+    }
+    .boxes-batch{
+        display: block;
+    }
+    .batches-box{
+        width: 100%;
+        margin: 0;
+    }
+    .span-webdev{
+        padding: 25px 8px;
+        margin-bottom: 10px;
+    }
+    .a-bookseat{
+        display: block;
+        width: 45%;
+        text-align: center;
+    }
+    .boxes-learning{
+        display: block;
+        padding: 0px;
+    }
+    .learning-boxes{
+        width: 100%;
+        margin: 20px 0px;
+        padding: 25px 0;
+    }
+    .placement-certificate{
+        width: 90%;
+    }
+    .left-angle, .right-angle{
+        display: none;
+    }
+    .a-bookdemo{
+        display: block;
+        width: 22%;
+    }
+    .immersive-learning{
+        background: none;
+        width: 90%;
+    }
+    .h3-immersive-learning{
+        font-size: 25px;
+    }
+    .span-imm-learn{
+        text-align: center;
+    }
+    .content-imm-learn{
+        width: 100%;
+    }
+    .p-sithubno{
+        width: 85%;
+        margin: 0 auto;
+    }
+    .sithubnumbers{
+        display: flex;
+        flex-wrap: wrap;
+        /* justify-content: space-evenly    ; */
+    }
+    .border{
+        width: 50%;
+    }
+    
+    .gallery-photos{
+        display: block;
+        text-align: center;
+    }   
+    .photos{
+        width: 60%;
+        margin: 0 auto;
+    }
+    .review-box{
+        width: 45%;
+    }
+    .review-box3{
+        display: none;
+    }
+    .time-table{
+        position: static;
+        width: 90%;
+    }
+    .time-table1, .time-table2{
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .for-boxes{
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .tick-design{
+        display: none;
+    }
+    .a-get-started{
+        width: 15%;
+        display: block;
+    }
+    .seat-contact{
+        display: block;
+        width: 95%;
+        margin: 0 auto;
+    }
+    .book-seat-demo{
+        width: 100%;
+        margin: 0;
+    }
+    .contact-options{
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    .ul-contact-circle{
+        display: block;
+    }
+    .li-contact-circle>a{
+        text-align: center;
+        display: inline-block;
+    }
+    .contact-circle{
+        width: 100px;
+        height: 100px;
+
+    }
+    .container19{
+        display: none;
+    }
+    .contact-options{
+        margin: 0;
+    }
+    .h2-payment{
+        text-align: center;
+        font-size: 25px;
+    }
+    .popular-search{
+        width: 85%;
+    }
+    .p-popular-search{
+        font-size: 14px;
+        text-align: center;
+    }
+    .h3-popular-search{
+        font-size: 30px;
+    }
+    .h2-FAQ{
+        font-size: 25px;
+    }
+    .seat-contact{
+        text-align: center;
+    }
+    .sithubnumbers{
+        display: block;
+    }
+    .border{
+        border: none;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:425px) {
+    .a-bookdemo{
+        width: 45%;
+    }
+    .platforms{
+        display: block;
+    }
+    .a-get-started{
+        width: 30%;
+        text-align: center;
+    }
+    .img-text{
+        text-align: center;
+    }
+    .quote{
+        font-size: 25px;
+    }
+    .review-box{
+        width: 100%;
+    }
+    .review-box2{
+        display: none;
+    }
+    .curriculum{
+        width: 100%;
+        margin: 10px 0;
+    }
+    .h4-curriculum{
+        font-size: 18px;
+    }
+    .keyfeatures{
+        width: 100%;
+        margin: 0;
+        position: relative;
+    }
+    .h4-features{
+        font-size: 18px;
+    }
+    .nav-item{
+        font-size: 14px;
+    }
+    .h6-lovely{
+        font-size: 14px;
+    }
+    .p-lovely{
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .h2-rightbox{
+        font-size: 18px;
+    }
+    .boxes{
+        width: 90%;
+    }
+    .work-txt{
+        font-size: 21px;
+    }
+    .google-icon{
+        font-size: 14px;
+    }
+    .star-group li{
+        margin: 3px 3px ;
+    }
+    .boxes-howwework{
+        width: 85%;
+    }
+    .h5-work-txt1{
+        font-size: 17.5px;
+    }
+    .p-work-txt1{
+        font-size: 14px;
+    }
+    .upcoming-batches{
+        width: 90%;
+    }
+    .joinustoday{
+        width: 90%;
+        padding: 20px 0px;
+    }
+    .h3-joinustoday{
+        font-size: 21px;
+    }
+    .a-bookseat{
+        width: 70%;
+        font-size: 12px;
+    }
+    .learningexperience{
+        width: 85%;
+    }
+    .p-learningexperience{
+        font-size: 14px;
+    }
+    .learning-boxes{ 
+        height: 400px;
+    }
+    .h3-upcoming{
+        font-size: 25px;
+    }
+    .book-now-btn{
+        width: 45%;
+    }
+    .boxes-syllabus{
+        width: 85%;
+    }
+    .work-img{
+        width: 100%;
+    }
+    .h3-web-design-syllabus{
+        font-size: 20px;
+    }
+    .p-web-deisgn-syllabus{
+        font-size: 15px;
+    }
+    .p-rightbox{
+        font-size: 14px;
+    }
+    .h2-bookfreedemo{
+        font-size: 20px;
+    }
+    .h5-free-demo{
+        font-size: 15px;
+    }
+    .h4-free-demo{
+        font-size: 18px;
+    }
+    .p-free-demo{
+        font-size: 14px;
+        width: 90%;
+    }
+    .h3-free-demo{
+        font-size: 22px;
+    }
+    .a-bookdemo{
+        width: 55%;
+    }
+    .immersive-learning{
+        width: 95%;
+        box-shadow: none;
+        padding: 0px;
+    }
+    .h3-immersive-learning{
+        font-size: 20px;
+    }
+    .p-immersive-learning{
+        font-size: 14px;
+    }
+    .ul-imm-learn{
+        font-size: 14px;
+    }
+    .contact-advisor{
+        margin-left: 0;
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    .h3-sithubno{
+        font-size: 25px;
+    }
+    .p-sithubno{
+        font-size: 14px;
+    }
+    .sithubnumbers{
+        display: block;
+    }
+    .border{
+        border: none;
+        width: 100%;
+    }
+    
+}
+@media screen and (max-width:1024px) {
+    .box-nav-item{
+        margin: 0 5px;
+    }
+    .box-nav-link{
+        font-size: 13px;
+    }
+}
+
