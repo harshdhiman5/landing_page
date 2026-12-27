@@ -13,6 +13,17 @@
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
     <link rel="stylesheet" href="responsive/responsive.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        [id] {
+            scroll-margin-top: 20px;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -36,28 +47,40 @@
             <div class="box-nav">
                 <ul>
                     <li class="box-nav-item">
-                        <a href="home.html" class="box-nav-link">Home</a>
+                        <a href="#home" class="box-nav-link">Home</a>
                     </li>
                     <li class="box-nav-item">
-                        <a href="howwework.html" class="box-nav-link">How We Work</a>
+                        <a href="#how-we-work" class="box-nav-link">How We Work</a>
                     </li>
                     <li class="box-nav-item">
-                        <a href="coursemodule.html" class="box-nav-link">Course Module</a>
+                        <a href="#courses" class="box-nav-link">Course Module</a>
                     </li>
                     <li class="box-nav-item">
-                        <a href="whychoosesithub.html" class="box-nav-link">Why Choose Sithub</a>
+                        <a href="#why-choose-sithub" class="box-nav-link">Why Choose Sithub</a>
                     </li>
                     <li class="box-nav-item">
-                        <a href="studentsays.html" class="box-nav-link">Student Says</a>
+                        <a href="#reviews" class="box-nav-link">Student Says</a>
                     </li>
                     <li class="box-nav-item">
-                        <a href="paymentoptions.html" class="box-nav-link">Payment Options</a>
+                        <a href="#payment" class="box-nav-link">Payment Options</a>
+                    </li>
+                    <li class="box-nav-item">
+                        <a href="#batches" class="box-nav-link">Upcoming Batches</a>
+                    </li>
+                    <li class="box-nav-item">
+                        <a href="#gallery" class="box-nav-link">Gallery</a>
+                    </li>
+                    <li class="box-nav-item">
+                        <a href="#placements" class="box-nav-link">Placements</a>
+                    </li>
+                    <li class="box-nav-item">
+                        <a href="#contact" class="box-nav-link">Contact</a>
                     </li>
                 </ul>
             </div>
         </div>
     </div>
-    <div class="container2">
+    <div class="container2" id="home">
         <div class="boxes">
             <div class="div-leftbox">
                 <form action="" method="post" class="left-box">
@@ -100,7 +123,7 @@
             </div>
         </div>
     </div>
-    <div class="container3">
+    <div class="container3" id="how-we-work">
         <div class="howwework">
             <h2 class="work-txt">How We Work</h2>
         </div>
@@ -156,7 +179,7 @@
             </div>
         </div>
     </div>
-    <div class="container4">
+    <div class="container4" id="courses">
         <div class="web-design-syllabus">
             <h3 class="h3-web-design-syllabus">Web Designing Full Course Syllabus</h3>
             <p class="p-web-design-syllabus">Industry experts design Our Web Designing Course in Uttam Nagar, Delhi</p>
@@ -216,7 +239,7 @@
         </div>
     </div>
 
-    <div class="container5">
+    <div class="container5" id="batches">
         <div class="upcoming-batches">
             <h3 class="h3-upcoming">Upcoming Batches</h3>
             <p class="p-upcoming">Stay informed about our upcoming online and in-person classes! Refer to the batch
@@ -354,7 +377,7 @@
             </div>
         </div>
     </div>
-    <div class="container8">
+    <div class="container8" id="placements">
         <div class="placements">
             <h3 class="h3-placements">Placements of the month</h3>
         </div>
@@ -379,7 +402,7 @@
             <a href="book-demo.html" class="a-bookdemo">Book a Free Demo</a>
         </div>
     </div>
-    <div class="container10">
+    <div class="container10" id="why-choose-sithub">
         <div class="whychoosesithub">
             <h3 class="h3-why-sithub">Why you Choose SITHUB</h3>
         </div>
@@ -443,7 +466,7 @@
             </div>
         </div>
     </div>
-    <div class="container12">
+    <div class="container12" id="gallery">
         <div class="gallery">
             <h3 class="h3-gallery">Our Gallery</h3>
         </div>
@@ -463,7 +486,7 @@
             </div>
         </div>
     </div>
-    <div class="container13">
+    <div class="container13" id="reviews">
         <div class="above-google-review">
             <h5 class="h5-google-review">Google Review</h5>
             <h4 class="h4-google-review">4.8 Stars | 561 Reviews</h4>
@@ -622,7 +645,7 @@
             <a href="getstarted.html" class="a-get-started">Get Started</a>
         </div>
     </div>
-    <div class="container15">
+    <div class="container15" id="contact">
         <div class="seat-contact">
             <div class="book-seat-demo">
                 <form action="" method="post" class="form-book-demo">
@@ -668,7 +691,7 @@
             </div>
         </div>
     </div>
-    <div class="container16">
+    <div class="container16" id="payment">
         <div class="payment">
             <h2 class="h2-payment">Payment Options</h2>
             <div class="platforms">
@@ -756,9 +779,9 @@
         <div class="footer">
             <p><i class="fa-solid fa-location-dot"></i> SITHUB®, 32, Gramsabha Sewak Park Uttam Nagar, Near by Dwarka
                 Mod Metro Station, Pillar No. 774, New Delhi- 110059.</p>
-            <div class="angle-up-icon">
+            <a href="#home" class="angle-up-icon" aria-label="Back to top">
                 <i class="fa-solid fa-angles-up angles-up" style="color:orangered;"></i>
-            </div>
+            </a>
         </div>
     </div>
 </body>
